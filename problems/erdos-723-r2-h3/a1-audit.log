@@ -1,0 +1,4 @@
+PASS: 66 mutually inequivalent recorded matrices (all 720 row permutations).
+PASS: 3,300 rejected matrices map to the recorded set by explicit permutations.
+PASS: exactly 3,366 listed blocking clauses added; base clauses unchanged.
+Scope: the published A1 CNF and its projections; not the A2 or final search.

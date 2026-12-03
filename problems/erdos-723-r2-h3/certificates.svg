@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="340" viewBox="0 0 690 340" role="img" aria-labelledby="title desc">
+  <title id="title">10차 사영평면 계산 증명의 세 갈래</title>
+  <desc id="desc">무게 15 인증서 직접 확인, 무게 16 미실행, 원시 무게 19의 A1 첫 단계만 직접 확인. 세 가지 전체 독립 검증은 완료되지 않았다.</desc>
+  <rect x="1" y="1" width="688" height="338" rx="20" fill="#f6f8fa" stroke="#d7e1e7"/>
+  <g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, sans-serif" fill="#142f40">
+    <text x="25" y="44" font-size="27" font-weight="700">10차 평면을 가정하면 세 경우 중 하나</text>
+    <text x="25" y="74" font-size="17">무게 = 이진 코드에서 1인 자리의 개수</text>
+    <path d="M123 114V99H567V114 M345 99V114" fill="none" stroke="#5b7889" stroke-width="2"/>
+    <rect x="25" y="114" width="197" height="132" rx="10" fill="#dff0ec"/>
+    <rect x="246" y="114" width="197" height="132" rx="10" fill="#e8edf3"/>
+    <rect x="467" y="114" width="197" height="132" rx="10" fill="#f9ead9"/>
+    <text x="123" y="151" font-size="23" text-anchor="middle" font-weight="700">무게 15</text>
+    <text x="123" y="186" font-size="17" text-anchor="middle">공개 CNF의 인증서</text>
+    <text x="123" y="216" font-size="19" text-anchor="middle" font-weight="700" fill="#146051">직접 확인</text>
+    <text x="345" y="151" font-size="23" text-anchor="middle" font-weight="700">무게 16</text>
+    <text x="345" y="186" font-size="17" text-anchor="middle">326.2 GiB 인증서</text>
+    <text x="345" y="216" font-size="19" text-anchor="middle" font-weight="700">미실행</text>
+    <text x="565" y="151" font-size="21" text-anchor="middle" font-weight="700">원시 무게 19</text>
+    <text x="565" y="186" font-size="17" text-anchor="middle">A1 → A2 → 완성 검사</text>
+    <text x="565" y="216" font-size="19" text-anchor="middle" font-weight="700" fill="#864120">A1만 직접 확인</text>
+    <text x="25" y="286" font-size="19" font-weight="700">문헌은 세 경우를 모두 배제했다.</text>
+    <text x="25" y="314" font-size="17">이 저장소에서 직접 재실행한 결과는 위 표시 범위까지다.</text>
+  </g>
+</svg>

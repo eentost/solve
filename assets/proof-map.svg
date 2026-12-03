@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="690" height="583" viewBox="0 0 690 583" role="img" aria-labelledby="title desc">
-  <title id="title">세 문제, 네 가지 증명 아이디어</title>
-  <desc id="desc">23번은 오각형을 이중계수한다. 723번 하위 단계는 각 정수를 소수 거듭제곱 또는 예외로 분류한다. 770번은 유한체에서 다항식 근의 개수와 합을 이용한다. 723번 H2는 같은 행렬식의 값이 일치할 수 없음을 보인다.</desc>
-  <rect x="1" y="1" width="688" height="581" rx="22" fill="#f6f8fa" stroke="#d7e1e7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="710" viewBox="0 0 690 710" role="img" aria-labelledby="title desc">
+  <title id="title">세 문제, 다섯 가지 증명 아이디어</title>
+  <desc id="desc">23번은 오각형을 이중계수한다. 723번 하위 단계는 각 정수를 소수 거듭제곱 또는 예외로 분류한다. 770번은 유한체에서 다항식 근의 개수와 합을 이용한다. 723번 H2는 행렬식 모순을, H3는 세 갈래 계산 증명을 보여준다.</desc>
+  <rect x="1" y="1" width="688" height="708" rx="22" fill="#f6f8fa" stroke="#d7e1e7"/>
   <g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, sans-serif" fill="#142f40">
-    <text x="31" y="48" font-size="29" font-weight="700">세 문제, 네 가지 증명 아이디어</text>
+    <text x="31" y="48" font-size="29" font-weight="700">세 문제, 다섯 가지 증명 아이디어</text>
     <g transform="translate(26 72)">
       <rect width="638" height="112" rx="16" fill="#e0f1ef"/>
       <path d="M57 18 L89 42 L77 79 L37 79 L25 42" fill="none" stroke="#2d6269" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -35,6 +35,14 @@
       <text x="123" y="30" font-size="21" font-weight="700">723번 R2.H2 · 6차 사영평면을 배제하기</text>
       <text x="123" y="64" font-size="22" fill="#483b74" font-weight="700">같은 행렬식이 1이면서 0 또는 2?</text>
       <text x="123" y="92" font-size="16">입사행렬을 3으로 나눈 나머지로 보면 모순</text>
+    </g>
+    <g transform="translate(26 580)">
+      <rect width="638" height="112" rx="16" fill="#e4eff2"/>
+      <rect x="19" y="23" width="76" height="60" rx="10" fill="#d6e6ee"/>
+      <text x="57" y="61" font-size="19" fill="#264c64" text-anchor="middle" font-weight="700">SAT</text>
+      <text x="123" y="30" font-size="21" font-weight="700">723번 R2.H3 · 10차의 계산 증명</text>
+      <text x="123" y="64" font-size="21" fill="#264c64" font-weight="700">무게 15 · 16 · 원시 19를 각각 배제</text>
+      <text x="123" y="92" font-size="16">직접 재검증: 무게 15 인증서, 무게 19의 A1만</text>
     </g>
   </g>
 </svg>
