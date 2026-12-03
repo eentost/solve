@@ -1,0 +1,5 @@
+n=1: checked 32 grouped colorings; minimum=1
+n=2: checked 243 grouped colorings; minimum=4
+n=3: checked 1024 grouped colorings; minimum=9
+n=4: checked 3125 grouped colorings; minimum=16
+PASS: lower bound and matching construction agree in all four checks.
