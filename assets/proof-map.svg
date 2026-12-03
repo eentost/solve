@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="456" viewBox="0 0 690 456" role="img" aria-labelledby="title desc">
+  <title id="title">세 문제, 세 가지 증명 아이디어</title>
+  <desc id="desc">23번은 오각형을 이중계수한다. 723번 하위 단계는 각 정수를 소수 거듭제곱 또는 예외로 분류한다. 770번은 유한체에서 다항식 근의 개수와 합을 이용한다.</desc>
+  <rect x="1" y="1" width="688" height="454" rx="22" fill="#f6f8fa" stroke="#d7e1e7"/>
+  <g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, sans-serif" fill="#142f40">
+    <text x="31" y="48" font-size="29" font-weight="700">세 문제, 세 가지 증명 아이디어</text>
+    <g transform="translate(26 72)">
+      <rect width="638" height="112" rx="16" fill="#e0f1ef"/>
+      <path d="M57 18 L89 42 L77 79 L37 79 L25 42" fill="none" stroke="#2d6269" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M25 42 L57 18" fill="none" stroke="#a54725" stroke-width="4" stroke-dasharray="5 5"/>
+      <text x="123" y="30" font-size="21" font-weight="700">23번 · 오각형마다 변을 하나 없애기</text>
+      <text x="123" y="64" font-size="23" fill="#1f5b5d" font-weight="700">n⁵개 ÷ n³개 = 최소 n²개</text>
+      <text x="123" y="92" font-size="16">오각형 수 ÷ 한 변을 공유하는 오각형 수</text>
+    </g>
+    <g transform="translate(26 199)">
+      <rect width="638" height="112" rx="16" fill="#e7eef9"/>
+      <rect x="19" y="23" width="76" height="60" rx="10" fill="#d4e0f4"/>
+      <text x="57" y="61" font-size="25" fill="#274c85" text-anchor="middle" font-weight="700">2³</text>
+      <text x="123" y="30" font-size="21" font-weight="700">723번 R2.H1 · 소수 거듭제곱 분류</text>
+      <text x="123" y="64" font-size="23" fill="#274c85" font-weight="700">4=2², 8=2³, 9=3²</text>
+      <text x="123" y="92" font-size="16">2부터 11까지에서 예외는 6과 10</text>
+    </g>
+    <g transform="translate(26 326)">
+      <rect width="638" height="112" rx="16" fill="#faebd9"/>
+      <circle cx="57" cy="53" r="31" fill="#f3dbc3"/>
+      <text x="57" y="62" font-size="25" fill="#87411b" text-anchor="middle" font-weight="700">q?</text>
+      <text x="123" y="30" font-size="21" font-weight="700">770번 · 공약수를 다항식의 근으로 바꾸기</text>
+      <text x="123" y="64" font-size="22" fill="#87411b" font-weight="700">n개의 근 → 근의 합 → q=n+1</text>
+      <text x="123" y="92" font-size="16">공약수의 소인수 후보가 하나로 좁혀진다</text>
+    </g>
+  </g>
+</svg>

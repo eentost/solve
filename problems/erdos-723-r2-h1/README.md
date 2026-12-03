@@ -1,3 +1,5 @@
+[← 풀이 모아보기](../../README.md)
+
 # Erdős 723 R2.H1: 작은 차수의 소수 거듭제곱 분류
 
 ![2부터 11까지에서 소수 거듭제곱 8개는 파란색, 예외 6과 10은 주황색](powers.svg)
@@ -37,20 +39,23 @@
 | 소수 밑과 양의 지수로 제시한 8개 표현 | PASS |
 | 예외 2개의 소인수분해 | PASS |
 | 누락·잘못된 밑·잘못된 예외의 음성 대조 | 3건 모두 올바르게 거부 |
-| Lean 커널 검사 및 공리 감사 | 미실행 별도 단계 |
+| R2.H1과 동일한 명제의 Lean 커널·공리 검사 | **PASS, Lean 4.33.1** |
 | Left to Solve 공식 제출 | 하지 않음 |
 
-`python3 verify.py`로 유한 산술 검사를 재현할 수 있습니다(Python 3.9 이상, 외부 라이브러리 없음). 저장소 루트에서 실행합니다. [실행 결과](../../verification.txt)는 Lean 컴파일 결과가 아닙니다.
+`python3 verify.py`로 유한 산술 검사를 재현할 수 있습니다(Python 3.9 이상, 외부 라이브러리 없음). 이 문제 폴더에서 실행합니다. [실행 결과](verification.txt)는 Lean 컴파일 결과가 아닙니다.
 
-[Lean 초안](../../Erdos723.erdos_723.variants.leq_11.R2.H1.lean)은 플랫폼의 정확한 R2.H1 선언을 목표로 삼습니다. `interval_cases`로 범위를 분기하고, `isPrimePow_nat_iff`의 소수·지수 증인을 각 분기에 제공합니다. 6과 10에서는 해당 논리합 분기를 선택합니다.
+[상위 감축용 Lean 파일](Erdos723.erdos_723.variants.leq_11.R2.H1.lean)은 플랫폼의 정확한 R2.H1 선언을 목표로 삼습니다. `interval_cases`로 범위를 분기하고, `isPrimePow_nat_iff`의 소수·지수 증인을 각 분기에 제공합니다. 6과 10에서는 해당 논리합 분기를 선택합니다.
 
-정식 검증은 호환되는 [공식 프로젝트](https://github.com/lefttosolve2/open-math-agents)의 Lean/Mathlib 환경과 해당 감축 모듈이 필요합니다. 파일을 그 프로젝트의 `proofs/` 아래에 배치한 뒤 다음 명령으로 검사할 수 있습니다. 이 명령은 여기서 실행하지 않았습니다.
+## Lean 검증 재현
+
+[커널 검사 파일](kernel-check.lean)은 원본 감축에서 R2.H1 명제를 그대로 독립 파일에 옮기고, 같은 증명 본문을 적용한 것입니다. Formal Conjectures가 고정한 **Lean 4.33.1 / Mathlib v4.33.1** 환경에서 실행했습니다. [실제 출력](kernel-output.txt)을 보면 `#print axioms`는 `propext`, `Classical.choice`, `Quot.sound`만 보고합니다. `sorryAx`는 없습니다. 11의 증인을 잘못된 2¹로 바꾼 대조 파일은 Lean이 [타입 불일치로 거부했습니다](kernel-negative-control.txt). 이 결과는 독립 파일의 커널 검사이며, 원본 감축 전체를 직접 불러오는 제출형 검증 및 사이트 공식 채택과 다릅니다.
+
+재현 환경: [Formal Conjectures 9097e2f](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53), Mathlib 커밋 `0df444a360eaa60ab8c11dca51a86af692955474`. 해당 프로젝트 폴더에서 의존성 캐시와 커널을 사용할 수 있도록 설정한 뒤 실행합니다.
 
 ```sh
-lake env lean proofs/Erdos723.erdos_723.variants.leq_11.R2.H1.lean
+lake exe cache get
+lake env lean --threads=2 /path/to/solve/problems/erdos-723-r2-h1/kernel-check.lean
 ```
-
-단순 컴파일과 사이트의 공리 감사·채택 판정은 별개입니다. 보호 가능한 개인정보나 토큰은 이 자료의 일부가 아닙니다.
 
 ## 참고
 

@@ -1,0 +1,12 @@
+R2H1Negative.lean:32:71: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.390 = ?m.390
+but is expected to have type
+  2 ^ 1 = 11
+in the application
+  ⟨Mathlib.Meta.NormNum.isNat_lt_true (Mathlib.Meta.NormNum.isNat_ofNat ℕ (Eq.refl 0))
+      (Mathlib.Meta.NormNum.isNat_ofNat ℕ (Eq.refl 1)) (Eq.refl false),
+    rfl⟩
+'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+"4.33.1"
