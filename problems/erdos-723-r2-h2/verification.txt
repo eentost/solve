@@ -1,0 +1,12 @@
+Lean 4.33.1 / Mathlib v4.33.1
+
+$ lake env lean --threads=2 OrderSixObstruction.lean
+'OrderSix.determinant_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+"4.33.1"
+Exit status: 0
+
+$ lake env lean --threads=2 OrderSixViaBruckRyser.lean
+'OrderSix.six_not_sum_two_squares' depends on axioms: [propext, Quot.sound]
+'OrderSix.h2_of_bruckRyserAtSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+"4.33.1"
+Exit status: 0

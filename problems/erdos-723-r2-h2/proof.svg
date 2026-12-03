@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="369" viewBox="0 0 690 369" role="img" aria-labelledby="title desc">
+  <title id="title">6차 사영평면을 가정하면 생기는 행렬식 모순</title>
+  <desc id="desc">43×43 입사행렬에서 21차원 직교 벡터 공간을 찾는다. 3을 법으로 삼아 같은 행렬식을 두 방식으로 계산하면 1과 2가 되어 모순이다.</desc>
+  <rect x="1" y="1" width="688" height="367" rx="21" fill="#f6f8fa" stroke="#d8e2e8"/>
+  <g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, sans-serif" fill="#143243">
+    <text x="25" y="44" font-size="28" font-weight="700">6차 사영평면을 가정해 보면</text>
+    <rect x="25" y="64" width="640" height="70" rx="12" fill="#e4eef6"/>
+    <text x="44" y="92" font-size="19" font-weight="700">43×43 입사행렬에서 서로 직교하는 21개 방향을 찾는다</text>
+    <text x="44" y="116" font-size="16">모든 계산은 3으로 나눈 나머지로 본다</text>
+    <line x1="345" x2="345" y1="135" y2="154" stroke="#587787" stroke-width="2"/>
+    <path d="M172 166V155H518V166" stroke="#587787" stroke-width="2" fill="none"/>
+    <rect x="25" y="167" width="305" height="116" rx="14" fill="#def0ed"/>
+    <rect x="360" y="167" width="305" height="116" rx="14" fill="#f9e7d6"/>
+    <text x="43" y="199" font-size="20" font-weight="700">① 기저 변환으로 계산</text>
+    <text x="43" y="228" font-size="16">0이 아닌 수의 제곱</text>
+    <text x="43" y="262" font-size="28" fill="#0b5254" font-weight="700">행렬식 = 1</text>
+    <text x="378" y="199" font-size="20" font-weight="700">② 열 21쌍을 바꿔 계산</text>
+    <text x="378" y="228" font-size="16">부호가 바뀐 제곱</text>
+    <text x="378" y="262" font-size="28" fill="#803815" font-weight="700">행렬식 = 0 또는 2</text>
+    <text x="25" y="324" font-size="20" font-weight="700">두 번째 계산에서는 1이 나올 수 없다.</text>
+    <text x="25" y="349" font-size="17">따라서 6차 사영평면은 존재하지 않는다.</text>
+  </g>
+</svg>
