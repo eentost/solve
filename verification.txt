@@ -1,0 +1,11 @@
+ 2 = 2^1  prime-power witness
+ 3 = 3^1  prime-power witness
+ 4 = 2^2  prime-power witness
+ 5 = 5^1  prime-power witness
+ 6 = 2 × 3  exception
+ 7 = 7^1  prime-power witness
+ 8 = 2^3  prime-power witness
+ 9 = 3^2  prime-power witness
+10 = 2 × 5  exception
+11 = 11^1  prime-power witness
+PASS: 10 cases; 3 negative controls rejected.
