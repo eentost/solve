@@ -1,0 +1,48 @@
+A2 independent controls
+
+DRAT-trim commit: 2e3b2dc0ecf938addbd779d42877b6ed69d9a985
+Case 14 augmented CNF with an empty DRAT file:
+s NOT VERIFIED
+
+Case 14, changed row permutation (repeated position):
+ValueError: invalid row or column permutation
+
+Case 14, changed negative incidence blocker:
+ValueError: unexpected blocker
+
+cake_lpr commit: 033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2
+Released sources assembly and support files checked against published SHA-256 list:
+Makefile: OK
+basis_ffi.c: OK
+cake_lpr.S: OK
+cake_lpr_arm8.S: OK
+
+Four variables, four positive unit clauses and their all-negative clause:
+s VERIFIED UNSAT
+
+Same certificate with the fourth unit switched to negative (one satisfying assignment):
+c Checking failed at line: 0. Reason: pivot must be non-zero
+
+Published augmented CNFs and converted LRAT, for the 15 cases with no full candidate:
+Case 4: s VERIFIED UNSAT
+Case 10: s VERIFIED UNSAT
+Case 14: s VERIFIED UNSAT
+Case 19: s VERIFIED UNSAT
+Case 28: s VERIFIED UNSAT
+Case 29: s VERIFIED UNSAT
+Case 30: s VERIFIED UNSAT
+Case 31: s VERIFIED UNSAT
+Case 35: s VERIFIED UNSAT
+Case 40: s VERIFIED UNSAT
+Case 44: s VERIFIED UNSAT
+Case 45: s VERIFIED UNSAT
+Case 59: s VERIFIED UNSAT
+Case 61: s VERIFIED UNSAT
+Case 62: s VERIFIED UNSAT
+
+Published paper appendix (Inequiv. column):
+All 66 recorded counts agree; distinct orbits not re-enumerated.
+
+Case 6: command timed out after 1400 seconds (exit 124); no verdict.
+a22147579a7ced01a03475b6b0641fd04d0f9ca077ae1f7dab2037cd11eb482a  cnf/a2.6.check.cnf
+5b5732445047aa017230f1ee1472889c36c9f17169bb33ba03cc1ad884484bed  out/a2.6.proof
