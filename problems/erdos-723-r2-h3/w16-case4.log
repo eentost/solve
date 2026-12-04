@@ -1,0 +1,39 @@
+Zenodo record 3767062 / 4.7z
+Publisher MD5: 95ba318b41e63d86a8975011e72eb524 (matched)
+363252823 4.1925.lex.simp.trim.out
+4751032 4.lex.cnf
+TOTAL 368003855
+
+Archived input and archived certificate (not verified in these replays):
+p cnf 11159 193298
+
+checker.log
+c conflict claimed, but not detected
+s NOT VERIFIED
+
+forward.log
+c RAT check failed on all possible pivots
+c failed at proof line 17 (modulo deletion errors)
+s NOT VERIFIED
+
+plain.log
+c conflict claimed, but not detected
+s NOT VERIFIED
+
+GRATgen d2ff883 (display-only Boost stub, progress disabled):
+grat-diagnostic/positive.log:s VERIFIED
+grat-diagnostic/negative.log:c FAILED: RUP check failed on empty clause
+grat-diagnostic/negative.log:s ERROR
+grat-diagnostic/archived.log:c FAILED: RAT check failed due to false pivot
+grat-diagnostic/archived.log:s ERROR
+
+New LRAT on the archived formula, CaDiCaL:
+f13d74439a5b5c963ac5b02d05ce93a8098018b8
+s UNSATISFIABLE
+c total real time since initialization:          685.95    seconds
+c exit 20
+980277443 native-lrat/case4.lrat
+
+New LRAT checked by cake_lpr:
+033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2
+s VERIFIED UNSAT
