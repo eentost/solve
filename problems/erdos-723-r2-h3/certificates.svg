@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="690" height="340" viewBox="0 0 690 340" role="img" aria-labelledby="title desc">
   <title id="title">10차 사영평면 계산 증명의 세 갈래</title>
-  <desc id="desc">무게 15 인증서 직접 확인, 무게 16의 4번 CNF 새 인증서 검증, 원시 무게 19의 A1과 A2 65/66 직접 확인, 최종 완성 배제 미실행. 세 가지 전체 독립 검증은 완료되지 않았다.</desc>
+  <desc id="desc">무게 15 인증서 직접 확인, 무게 16의 4번 CNF 새 인증서 검증, 원시 무게 19의 A1과 A2 66/66 직접 확인, 최종 완성 배제 미실행. 세 가지 전체 독립 검증은 완료되지 않았다.</desc>
   <rect x="1" y="1" width="688" height="338" rx="20" fill="#f6f8fa" stroke="#d7e1e7"/>
   <g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, sans-serif" fill="#142f40">
     <text x="25" y="44" font-size="27" font-weight="700">10차 평면을 가정하면 세 경우 중 하나</text>
@@ -17,7 +17,7 @@
     <text x="345" y="216" font-size="19" text-anchor="middle" font-weight="700">새 인증서 확인</text>
     <text x="565" y="151" font-size="21" text-anchor="middle" font-weight="700">원시 무게 19</text>
     <text x="565" y="186" font-size="17" text-anchor="middle">A1 → A2 → 완성 검사</text>
-    <text x="565" y="216" font-size="19" text-anchor="middle" font-weight="700" fill="#864120">A1 · A2 65/66 확인</text>
+    <text x="565" y="216" font-size="19" text-anchor="middle" font-weight="700" fill="#864120">A1 · A2 66/66 확인</text>
     <text x="25" y="286" font-size="19" font-weight="700">문헌은 세 경우를 모두 배제했다.</text>
     <text x="25" y="314" font-size="17">이 저장소에서 직접 재실행한 결과는 위 표시 범위까지다.</text>
   </g>

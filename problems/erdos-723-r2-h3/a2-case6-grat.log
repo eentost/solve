@@ -1,0 +1,61 @@
+A2 case 6 published CNF and DRAT replay
+
+Input hashes:
+a22147579a7ced01a03475b6b0641fd04d0f9ca077ae1f7dab2037cd11eb482a  cnf/a2.6.check.cnf
+5b5732445047aa017230f1ee1472889c36c9f17169bb33ba03cc1ad884484bed  out/a2.6.proof
+
+GRATgen commit, then source and display-only compatibility header hashes:
+d2ff883b0c480176af53216dfce958424721d373
+5bfc04db7dceae3bbc841107a9ae77d7131c66cc069a8adc690b2d13ebedbab1  gratgen/gratgen.cpp
+fc980b3bc34fd83a3552c9269827ba41cac4c533138f123a4d6fba1a1ec6d48b  gratgen/display-only/boost/progress.hpp
+
+Command (paths relative to extracted A2 archive):
+gratgen cnf/a2.6.check.cnf out/a2.6.proof -j 4 --no-progress-bar
+
+Exit code: 0
+UTC start/end:
+2026-12-04T04:24:08Z
+2026-12-04T04:46:21Z
+
+Checker output:
+c sizeof(cdb_t) = 4
+c sizeof(cdb_t*) = 8
+c Using RAT run heuristics
+c Parsing formula ... 257385ms
+c Parsing proof (ASCII format) ... 91951ms
+c Forward pass ... 12839ms
+c Starting Backward pass
+c Checking with 4 parallel threads
+c Waiting for aux-threads ...done
+c Lemmas processed by threads: 391762 443427 454470 461850 mdev: 0.0526577
+c Finished Backward pass: 969735ms
+s VERIFIED
+c Timing statistics (ms)
+c Parsing:  349337
+c Checking: 982601
+c   * bwd:  969735
+c Writing:  0
+c Overall:  1332022
+c   * vrf:  1332022
+
+c Lemma statistics
+c RUP lemmas:  1751498
+c RAT lemmas:  0
+c   RAT run heuristics:   0
+c Total lemmas:  1751498
+
+c Size statistics (bytes)
+c Number of clauses: 2609548
+c Clause DB size:  541799816
+c Item list:       73941424
+c Pivots store:    16777216
+
+Shell elapsed and CPU times:
+
+real	22m12.099s
+user	70m29.826s
+sys	0m7.294s
+
+Tiny control results:
+s VERIFIED
+s ERROR
